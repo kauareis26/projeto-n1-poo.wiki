@@ -27,6 +27,8 @@
 * **CaixaLanchonete:
 
 ## 3. Storyboard (Sequência de Cenas/Telas)
+<img width="980" height="537" alt="image" src="https://github.com/user-attachments/assets/6b9420ed-75a2-435f-a867-f2cc9f4caa32" />
+
 
 
 ## 4. Vídeo Explicativo
